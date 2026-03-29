@@ -44,7 +44,7 @@ I know how to keep the pace (and the balance).
 
 ## 🌍 Where to Find Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kristýna%20Mandíková-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kristyna-mandikova/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kristýna%20Mandíková-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kristyna-c/)
 
 ---
 
